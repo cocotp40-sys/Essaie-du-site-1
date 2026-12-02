@@ -1,7 +1,6 @@
-
 body {
     font-family: Arial, sans-serif;
-    background-color:  #262626 ;
+    background-color: #262626;
     margin: 0;
     padding: 0;
 }
@@ -24,10 +23,9 @@ header h1 {
     margin-left: 10px;
 }
 
-
-
+/* --- BARRE DE NAVIGATION --- */
 nav {
-    background-color: #006efe ;
+    background-color: #006efe;
     position: relative;      
     height: 80px;
     display: flex;
@@ -37,8 +35,10 @@ nav {
 
 .premier-lien {
     position: absolute;
-    left: 0;
-    bottom: 10px;           
+    left: 15px;
+    bottom: 10px;
+    z-index: 10; /* Garantit que le lien reste cliquable au premier plan */
+    display: inline-block;
 }
 
 .centre-liens {
@@ -55,17 +55,44 @@ nav a {
 }
 
 nav a:hover {
-    text-decoration: underlice
-    }
+    text-decoration: underline;
+}
+
+/* --- GESTION DES IMAGES --- */
+nav .img_deg {
+    height: 60px;
+    width: auto;
+    display: block;
+    border-radius: 6px;
+}
+
+.pos_cen .img_deg {
+    width: 150px;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Effet au survol sur l'image cliquable de Marteen */
+.pos_cen a {
+    display: inline-block;
+    cursor: pointer;
+}
+
+.pos_cen a .lien-joueur:hover {
+    transform: scale(1.05);
+    transition: transform 0.2s ease;
+}
+
+/* --- BLOCS JOUEURS --- */
 .pos_cen {
     width: 70%;
     margin: 30px auto;  
-   
     text-align: center;
     color: white;
     padding: 15px;       
     border-radius: 8px;
 }
+
 .partie1 { background-color: blueviolet; }
 .partie2 { background-color: skyblue; }
 .partie3 { background-color: darkorange; }
@@ -73,145 +100,111 @@ nav a:hover {
 .partie5 { background-color: mediumpurple; }
 .partie6 { background-color: darkblue; }
 
-
-.section_suptitle
-{
+/* --- RESTE DE TON CSS --- */
+.section_suptitle {
     text-align: center;
     color: blue;
     font-size: 20px;
- }
+}
 
+.section_title {
+    text-align: center;
+    color: white;
+    font-size: 50px;
+}
 
-.section_title
-{
-   text-align: center;
-   color: white;
-   font-size: 50px;
- }
-
-.section_subtitle
-{
+.section_subtitle {
     text-align: center;
     color: white;
     font-size: 15px;
- }
-
-
-
- .section_content
- {
- text-align: center;
- color: white;
- font-size: 22px;
 }
 
- .section_content2
- {
-
-  display: flex;
- color: white;
- text-align: center;
- font-size: 23px;
-    }
-
-
-.section_content3
- {
-
-  display: flex;
- color: white;
- text-align: center;
- font-size: 20px;
-
-
-    }
-
-
-
-
-.image1
-{
-  width: 500px;
-  height: auto;
+.section_content {
+    text-align: center;
+    color: white;
+    font-size: 22px;
 }
 
-.image2
-{
-    float:right;
-  width: 500px;
-  height: auto; 
+.section_content2 {
+    display: flex;
+    color: white;
+    text-align: center;
+    font-size: 23px;
 }
 
-.image3
-{
-    float:right;
-  width: 400px;
-  height: auto; 
+.section_content3 {
+    display: flex;
+    color: white;
+    text-align: center;
+    font-size: 20px;
 }
-.SON
-{
- text-align: left;
- color: white;
- margin-left: 1%;
+
+.image1 {
+    width: 500px;
+    height: auto;
+}
+
+.image2 {
+    float: right;
+    width: 500px;
+    height: auto; 
+}
+
+.image3 {
+    float: right;
+    width: 400px;
+    height: auto; 
+}
+
+.SON {
+    text-align: left;
+    color: white;
+    margin-left: 1%;
 }   
-.metier
- {
-margin-left: 1%;
-}
-.brr
-{
-color: white;
-margin-left: 1%;
-}
-.time
-{
-color: white;
-margin-left: 23%;
-}
-.time2
-{
-color: white;
-margin-left: 27%;
+
+.metier {
+    margin-left: 1%;
 }
 
-.classique
-{
-    float:center;
+.brr {
+    color: white;
+    margin-left: 1%;
+}
+
+.time {
+    color: white;
+    margin-left: 23%;
+}
+
+.time2 {
+    color: white;
+    margin-left: 27%;
+}
+
+.classique {
     margin-left: 22%;
-    
-
-   
 }
 
-
-.UNO
-{
-color: white;
-margin-left: 23%;
-color: white;
+.UNO {
+    color: white;
+    margin-left: 23%;
 }
 
-
-.chouchou
-{
-margin-left: 23%;
-color: white;
+.chouchou {
+    margin-left: 23%;
+    color: white;
 }
 
-
-.chouM
-{
-
-margin-left: 20%;
+.chouM {
+    margin-left: 20%;
 }
-.MATE
-{
-color: white;
- text-align: center;
-  font-size: 18px;
-}
-.nom
-{
 
-margin-left: 20%;
+.MATE {
+    color: white;
+    text-align: center;
+    font-size: 18px;
+}
+
+.nom {
+    margin-left: 20%;
 }
